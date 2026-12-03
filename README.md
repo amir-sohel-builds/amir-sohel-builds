@@ -31,6 +31,8 @@ Personal projects, built in my own time. Not my employer's work.
 
 **[agent-skills](https://github.com/amir-sohel-builds/agent-skills)**: 17 TPM tools that run, not advice. Every skill ships a script, a worked example, and an eval.
 
+**[launch-gate](https://amir-sohel-builds.github.io/launch-gate/)**: the agent launch checks, running live. Four sample agents go through thirteen blocking checks on a schedule, using the real checker and evals from agent-skills.
+
 **[jobfunnel](https://github.com/amir-sohel-builds/jobfunnel)**: a deterministic job-search tracker with transparent, rule-based scoring. No scraping, and no LLM in the core loop.
 
 [Portfolio](https://amir-sohel-builds.github.io) | [LinkedIn](https://www.linkedin.com/in/asohel) | [Email](mailto:aot.amirsohel@gmail.com)
