@@ -25,9 +25,11 @@ I lead technical programs for platform and AI infrastructure, and I like owning 
 - Every launch can be undone in one step.
 - Deterministic where it works. AI where it earns its place. Measure both.
 
-## Tools I build for TPMs
+## What I build in my own time
 
-Personal projects, built in my own time. Not my employer's work.
+Personal projects. Not my employer's work.
+
+**[Systems](https://amir-sohel-builds.github.io/systems/)**: learn system design by running it. Interactive lessons where you overload a system and watch what breaks, a plan for the 45-minute design interview with an estimation calculator, and a studio to build an architecture and take parts offline.
 
 **[agent-skills](https://github.com/amir-sohel-builds/agent-skills)**: 17 TPM tools that run, not advice. Every skill ships a script, a worked example, and an eval.
 
