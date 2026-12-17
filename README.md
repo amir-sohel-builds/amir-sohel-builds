@@ -7,7 +7,7 @@ I lead technical programs for platform and AI infrastructure, and I like owning 
 
 ## What I do as a TPM
 
-**Agentic AI platform, from zero to production.** I was the program lead for an agent platform in the platform engineering org behind HBO Max, Discovery+, TNT Sports, and CNN. 79+ agents are live in production. Technical and non-technical teams get their agents and apps deployed and operated there, with evals, versioned prompts, rollback, cost tracking, and governed access to tools and data.
+**Agentic AI platform, from zero to production.** I was the program lead for an agent platform in the platform engineering org behind HBO Max, Discovery+, TNT Sports, and CNN. 79+ agents(_Q3'26_) are live in production. Technical and non-technical teams get their agents and apps deployed and operated there, with evals, versioned prompts, rollback, cost tracking, and governed access to tools and data.
 
 **Cloud cost, down 43% in a year.** I led decommissioning across a large AWS footprint with no customer impact, through peak streaming events.
 
